@@ -62,16 +62,10 @@
   <img src="https://img.shields.io/badge/JavaScript-D6A85E?style=for-the-badge&logo=javascript&logoColor=0D1117" alt="JavaScript" />
   <img src="https://img.shields.io/badge/SQL-344E41?style=for-the-badge&logo=postgresql&logoColor=F6E7B7" alt="SQL" />
   <img src="https://img.shields.io/badge/MySQL-233D4D?style=for-the-badge&logo=mysql&logoColor=F6E7B7" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-31572C?style=for-the-badge&logo=postgresql&logoColor=F6E7B7" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/FastAPI-40916C?style=for-the-badge&logo=fastapi&logoColor=F6E7B7" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PyTorch-7A6C3E?style=for-the-badge&logo=pytorch&logoColor=F6E7B7" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-B08940?style=for-the-badge&logo=tensorflow&logoColor=0D1117" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/Keras-7F5539?style=for-the-badge&logo=keras&logoColor=F6E7B7" alt="Keras" />
   <img src="https://img.shields.io/badge/Scikit--learn-5C6B3C?style=for-the-badge&logo=scikitlearn&logoColor=F6E7B7" alt="Scikit-learn" />
   <img src="https://img.shields.io/badge/Pandas-283618?style=for-the-badge&logo=pandas&logoColor=F6E7B7" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-355070?style=for-the-badge&logo=numpy&logoColor=F6E7B7" alt="NumPy" />
   <img src="https://img.shields.io/badge/Matplotlib-4F772D?style=for-the-badge&logo=plotly&logoColor=F6E7B7" alt="Matplotlib" />
   <img src="https://img.shields.io/badge/Jupyter-D6A85E?style=for-the-badge&logo=jupyter&logoColor=0D1117" alt="Jupyter" />
   <img src="https://img.shields.io/badge/Git-588157?style=for-the-badge&logo=git&logoColor=F6E7B7" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-386641?style=for-the-badge&logo=docker&logoColor=F6E7B7" alt="Docker" />
 </div>
